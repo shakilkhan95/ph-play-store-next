@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Apps page || PH Play Store",
+  title: "Apps Page || PH Play Store",
   description: "This is a application management website",
 };
 
