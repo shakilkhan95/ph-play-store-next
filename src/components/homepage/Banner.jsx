@@ -6,7 +6,7 @@ import Image from 'next/image';
 
 const Banner = () => {
     return (
-      <div className="bg-[#F5F5F5] py-16 lg:py-20 px-5 md:px-10">
+      <div className="pt-16 lg:pt-20 px-5 md:px-10">
         <div>
           <h1 className="text-7xl font-bold text-[#001931] text-center">
             We Build <br />{" "}

@@ -1,10 +1,14 @@
-import Banner from '@/components/Banner/Banner';
+import Banner from '@/components/homepage/Banner';
+import Stats from '@/components/homepage/Stats';
+import Trending from '@/components/homepage/Trending';
 import React from 'react';
 
 const HomePage = () => {
   return (
     <div>
       <Banner></Banner>
+      <Stats/>
+      <Trending/>
     </div>
   );
 };
